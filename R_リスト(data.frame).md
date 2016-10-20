@@ -31,5 +31,13 @@
 ### 特定列を取得
 
 ```R
-> traindata[1]
+> traindata[,1]
+```
+
+カラム名がついている場合（ここではtraindataにlabelプロパティがある場合）で取得可能。
+
+```R
+> traindata["label"]
+or
+> traindata$label
 ```
