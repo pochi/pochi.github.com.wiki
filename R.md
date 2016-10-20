@@ -1,2 +1,3 @@
 - [変数](https://github.com/pochi/pochi.github.com/wiki/R_%E5%A4%89%E6%95%B0)
 - [データ型](https://github.com/pochi/pochi.github.com/wiki/R_%E3%83%87%E3%83%BC%E3%82%BF%E5%9E%8B)
+- [基本計算](https://github.com/pochi/pochi.github.com/wiki/R_%E5%9F%BA%E6%9C%AC%E6%BC%94%E7%AE%97)
